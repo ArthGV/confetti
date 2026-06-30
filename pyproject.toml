@@ -31,10 +31,5 @@ dependencies = [
 toml = ["tomli>=2.0; python_version < '3.11'"]
 dev = ["pytest>=7.0"]
 
-[project.urls]
-Homepage = "https://github.com/yourusername/confetti"
-Repository = "https://github.com/yourusername/confetti"
-Issues = "https://github.com/yourusername/confetti/issues"
-
 [tool.hatch.build.targets.wheel]
 packages = ["src/confetti"]
