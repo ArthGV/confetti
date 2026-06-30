@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "confetti-config"
+version = "1.0.0"
+description = "A tiny, dependency-light config loader with dot-access, for YAML, JSON, and TOML."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [
+    { name = "Artheme Gauthier-Villars", email = "arthemeg@gmail.com" }
+]
+keywords = ["config", "configuration", "yaml", "json", "toml", "settings"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "PyYAML>=5.1",
+]
+
+[project.optional-dependencies]
+toml = ["tomli>=2.0; python_version < '3.11'"]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/confetti"
+Repository = "https://github.com/yourusername/confetti"
+Issues = "https://github.com/yourusername/confetti/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/confetti"]
