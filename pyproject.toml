@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "confetti-config"
-version = "1.0.1"
+version = "1.0.2"
 description = "A tiny, dependency-light config loader with dot-access, for YAML, JSON, and TOML."
 readme = "README.md"
 license = "MIT"
